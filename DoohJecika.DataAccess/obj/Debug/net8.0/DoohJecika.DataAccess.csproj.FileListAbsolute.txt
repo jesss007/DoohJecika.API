@@ -1,0 +1,12 @@
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.DataAccess\bin\Debug\net8.0\DoohJecika.DataAccess.deps.json
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.DataAccess\bin\Debug\net8.0\DoohJecika.DataAccess.dll
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.DataAccess\bin\Debug\net8.0\DoohJecika.DataAccess.pdb
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.DataAccess\obj\Debug\net8.0\DoohJecika.DataAccess.csproj.AssemblyReference.cache
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.DataAccess\obj\Debug\net8.0\DoohJecika.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.DataAccess\obj\Debug\net8.0\DoohJecika.DataAccess.AssemblyInfoInputs.cache
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.DataAccess\obj\Debug\net8.0\DoohJecika.DataAccess.AssemblyInfo.cs
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.DataAccess\obj\Debug\net8.0\DoohJecika.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.DataAccess\obj\Debug\net8.0\DoohJecika.DataAccess.dll
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.DataAccess\obj\Debug\net8.0\refint\DoohJecika.DataAccess.dll
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.DataAccess\obj\Debug\net8.0\DoohJecika.DataAccess.pdb
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.DataAccess\obj\Debug\net8.0\ref\DoohJecika.DataAccess.dll

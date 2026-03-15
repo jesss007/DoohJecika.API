@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "QojEb6KDIVQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Interface\\DoohJecika.Interface.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\shree\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

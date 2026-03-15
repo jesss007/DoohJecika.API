@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|solutionrelative:doohjecika.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "DoohJecika.API\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\WeatherForecast.cs",
+              "RelativeToolTip": "DoohJecika.API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T06:48:19.051Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

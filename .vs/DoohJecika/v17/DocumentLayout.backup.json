@@ -1,0 +1,373 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.api\\controllers\\application\\inv\\screencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|solutionrelative:doohjecika.api\\controllers\\application\\inv\\screencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.api\\controllers\\application\\core\\tenantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|solutionrelative:doohjecika.api\\controllers\\application\\core\\tenantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF6C7E93-0675-409F-93C2-16505E73CB62}|DoohJecika.Service\\DoohJecika.Service.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.service\\application\\tenantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF6C7E93-0675-409F-93C2-16505E73CB62}|DoohJecika.Service\\DoohJecika.Service.csproj|solutionrelative:doohjecika.service\\application\\tenantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.model\\application\\core\\tenant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|solutionrelative:doohjecika.model\\application\\core\\tenant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BAAA8A0-ABFC-485F-8B66-30FCCF9E5807}|DoohJecika.DataAccess\\DoohJecika.DataAccess.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.dataaccess\\dataaccessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BAAA8A0-ABFC-485F-8B66-30FCCF9E5807}|DoohJecika.DataAccess\\DoohJecika.DataAccess.csproj|solutionrelative:doohjecika.dataaccess\\dataaccessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.api\\controllers\\application\\core\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|solutionrelative:doohjecika.api\\controllers\\application\\core\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4254D51-779A-4FCC-840D-95BA9CB87826}|DoohJecika.Interface\\DoohJecika.Interface.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.interface\\application\\core\\itenantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4254D51-779A-4FCC-840D-95BA9CB87826}|DoohJecika.Interface\\DoohJecika.Interface.csproj|solutionrelative:doohjecika.interface\\application\\core\\itenantservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF6C7E93-0675-409F-93C2-16505E73CB62}|DoohJecika.Service\\DoohJecika.Service.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.service\\application\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF6C7E93-0675-409F-93C2-16505E73CB62}|DoohJecika.Service\\DoohJecika.Service.csproj|solutionrelative:doohjecika.service\\application\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.model\\shared\\sharedmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|solutionrelative:doohjecika.model\\shared\\sharedmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF6C7E93-0675-409F-93C2-16505E73CB62}|DoohJecika.Service\\DoohJecika.Service.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.service\\application\\screenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF6C7E93-0675-409F-93C2-16505E73CB62}|DoohJecika.Service\\DoohJecika.Service.csproj|solutionrelative:doohjecika.service\\application\\screenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4254D51-779A-4FCC-840D-95BA9CB87826}|DoohJecika.Interface\\DoohJecika.Interface.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.interface\\application\\inv\\iscreenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4254D51-779A-4FCC-840D-95BA9CB87826}|DoohJecika.Interface\\DoohJecika.Interface.csproj|solutionrelative:doohjecika.interface\\application\\inv\\iscreenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.model\\shared\\staticmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|solutionrelative:doohjecika.model\\shared\\staticmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BAAA8A0-ABFC-485F-8B66-30FCCF9E5807}|DoohJecika.DataAccess\\DoohJecika.DataAccess.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.dataaccess\\idataaccessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BAAA8A0-ABFC-485F-8B66-30FCCF9E5807}|DoohJecika.DataAccess\\DoohJecika.DataAccess.csproj|solutionrelative:doohjecika.dataaccess\\idataaccessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4254D51-779A-4FCC-840D-95BA9CB87826}|DoohJecika.Interface\\DoohJecika.Interface.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.interface\\application\\core\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4254D51-779A-4FCC-840D-95BA9CB87826}|DoohJecika.Interface\\DoohJecika.Interface.csproj|solutionrelative:doohjecika.interface\\application\\core\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.model\\application\\core\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|solutionrelative:doohjecika.model\\application\\core\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.model\\application\\core\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|solutionrelative:doohjecika.model\\application\\core\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.api\\middleware\\dicontainermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|solutionrelative:doohjecika.api\\middleware\\dicontainermiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.api\\controllers\\shared\\sharedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|solutionrelative:doohjecika.api\\controllers\\shared\\sharedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.model\\application\\inv\\screen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|solutionrelative:doohjecika.model\\application\\inv\\screen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F371421-71D2-4F47-9013-E9BBBDF4D983}|DoohJecika.API\\DoohJecika.API.csproj|solutionrelative:doohjecika.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4254D51-779A-4FCC-840D-95BA9CB87826}|DoohJecika.Interface\\DoohJecika.Interface.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.interface\\doohjecika.interface.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D4254D51-779A-4FCC-840D-95BA9CB87826}|DoohJecika.Interface\\DoohJecika.Interface.csproj|solutionrelative:doohjecika.interface\\doohjecika.interface.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|c:\\users\\shree\\source\\repos\\doohjecika.api\\doohjecika.model\\doohjecika.model.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}|DoohJecika.Model\\DoohJecika.Model.csproj|solutionrelative:doohjecika.model\\doohjecika.model.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TenantService.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Service\\Application\\TenantService.cs",
+              "RelativeDocumentMoniker": "DoohJecika.Service\\Application\\TenantService.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Service\\Application\\TenantService.cs",
+              "RelativeToolTip": "DoohJecika.Service\\Application\\TenantService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T11:36:31.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TenantController.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\Controllers\\Application\\CORE\\TenantController.cs",
+              "RelativeDocumentMoniker": "DoohJecika.API\\Controllers\\Application\\CORE\\TenantController.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\Controllers\\Application\\CORE\\TenantController.cs",
+              "RelativeToolTip": "DoohJecika.API\\Controllers\\Application\\CORE\\TenantController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAA8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T06:37:03.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ScreenController.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\Controllers\\Application\\INV\\ScreenController.cs",
+              "RelativeDocumentMoniker": "DoohJecika.API\\Controllers\\Application\\INV\\ScreenController.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\Controllers\\Application\\INV\\ScreenController.cs",
+              "RelativeToolTip": "DoohJecika.API\\Controllers\\Application\\INV\\ScreenController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAIwDgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T05:27:38.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tenant.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\Application\\CORE\\Tenant.cs",
+              "RelativeDocumentMoniker": "DoohJecika.Model\\Application\\CORE\\Tenant.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\Application\\CORE\\Tenant.cs",
+              "RelativeToolTip": "DoohJecika.Model\\Application\\CORE\\Tenant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T11:06:56.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DataAccessService.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.DataAccess\\DataAccessService.cs",
+              "RelativeDocumentMoniker": "DoohJecika.DataAccess\\DataAccessService.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.DataAccess\\DataAccessService.cs",
+              "RelativeToolTip": "DoohJecika.DataAccess\\DataAccessService.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwD4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T05:58:48.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\Controllers\\Application\\CORE\\UserController.cs",
+              "RelativeDocumentMoniker": "DoohJecika.API\\Controllers\\Application\\CORE\\UserController.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\Controllers\\Application\\CORE\\UserController.cs",
+              "RelativeToolTip": "DoohJecika.API\\Controllers\\Application\\CORE\\UserController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T09:32:09.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITenantService.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Interface\\Application\\CORE\\ITenantService.cs",
+              "RelativeDocumentMoniker": "DoohJecika.Interface\\Application\\CORE\\ITenantService.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Interface\\Application\\CORE\\ITenantService.cs",
+              "RelativeToolTip": "DoohJecika.Interface\\Application\\CORE\\ITenantService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T11:33:36.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SharedModel.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\Shared\\SharedModel.cs",
+              "RelativeDocumentMoniker": "DoohJecika.Model\\Shared\\SharedModel.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\Shared\\SharedModel.cs",
+              "RelativeToolTip": "DoohJecika.Model\\Shared\\SharedModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T05:00:24.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ScreenService.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Service\\Application\\ScreenService.cs",
+              "RelativeDocumentMoniker": "DoohJecika.Service\\Application\\ScreenService.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Service\\Application\\ScreenService.cs",
+              "RelativeToolTip": "DoohJecika.Service\\Application\\ScreenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T15:00:24.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IScreenService.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Interface\\Application\\INV\\IScreenService.cs",
+              "RelativeDocumentMoniker": "DoohJecika.Interface\\Application\\INV\\IScreenService.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Interface\\Application\\INV\\IScreenService.cs",
+              "RelativeToolTip": "DoohJecika.Interface\\Application\\INV\\IScreenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:49:36.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Service\\Application\\UserService.cs",
+              "RelativeDocumentMoniker": "DoohJecika.Service\\Application\\UserService.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Service\\Application\\UserService.cs",
+              "RelativeToolTip": "DoohJecika.Service\\Application\\UserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:36:17.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StaticModel.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\Shared\\StaticModel.cs",
+              "RelativeDocumentMoniker": "DoohJecika.Model\\Shared\\StaticModel.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\Shared\\StaticModel.cs",
+              "RelativeToolTip": "DoohJecika.Model\\Shared\\StaticModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T14:50:58.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IDataAccessService.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.DataAccess\\IDataAccessService.cs",
+              "RelativeDocumentMoniker": "DoohJecika.DataAccess\\IDataAccessService.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.DataAccess\\IDataAccessService.cs",
+              "RelativeToolTip": "DoohJecika.DataAccess\\IDataAccessService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T06:53:32.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Interface\\Application\\CORE\\IUserService.cs",
+              "RelativeDocumentMoniker": "DoohJecika.Interface\\Application\\CORE\\IUserService.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Interface\\Application\\CORE\\IUserService.cs",
+              "RelativeToolTip": "DoohJecika.Interface\\Application\\CORE\\IUserService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:29:30.372Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserInfo.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\Application\\CORE\\UserInfo.cs",
+              "RelativeDocumentMoniker": "DoohJecika.Model\\Application\\CORE\\UserInfo.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\Application\\CORE\\UserInfo.cs",
+              "RelativeToolTip": "DoohJecika.Model\\Application\\CORE\\UserInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:07:59.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\Application\\CORE\\User.cs",
+              "RelativeDocumentMoniker": "DoohJecika.Model\\Application\\CORE\\User.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\Application\\CORE\\User.cs",
+              "RelativeToolTip": "DoohJecika.Model\\Application\\CORE\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T07:28:00.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DIContainerMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\Middleware\\DIContainerMiddleware.cs",
+              "RelativeDocumentMoniker": "DoohJecika.API\\Middleware\\DIContainerMiddleware.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\Middleware\\DIContainerMiddleware.cs",
+              "RelativeToolTip": "DoohJecika.API\\Middleware\\DIContainerMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T12:04:40.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SharedController.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\Controllers\\Shared\\SharedController.cs",
+              "RelativeDocumentMoniker": "DoohJecika.API\\Controllers\\Shared\\SharedController.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\Controllers\\Shared\\SharedController.cs",
+              "RelativeToolTip": "DoohJecika.API\\Controllers\\Shared\\SharedController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T12:01:05.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Screen.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\Application\\INV\\Screen.cs",
+              "RelativeDocumentMoniker": "DoohJecika.Model\\Application\\INV\\Screen.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\Application\\INV\\Screen.cs",
+              "RelativeToolTip": "DoohJecika.Model\\Application\\INV\\Screen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T14:29:04.826Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\Program.cs",
+              "RelativeDocumentMoniker": "DoohJecika.API\\Program.cs",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.API\\Program.cs",
+              "RelativeToolTip": "DoohJecika.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:37:51.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DoohJecika.Model.csproj",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\DoohJecika.Model.csproj",
+              "RelativeDocumentMoniker": "DoohJecika.Model\\DoohJecika.Model.csproj",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Model\\DoohJecika.Model.csproj",
+              "RelativeToolTip": "DoohJecika.Model\\DoohJecika.Model.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T05:31:31.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DoohJecika.Interface.csproj",
+              "DocumentMoniker": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Interface\\DoohJecika.Interface.csproj",
+              "RelativeDocumentMoniker": "DoohJecika.Interface\\DoohJecika.Interface.csproj",
+              "ToolTip": "C:\\Users\\shree\\source\\repos\\DoohJecika.API\\DoohJecika.Interface\\DoohJecika.Interface.csproj",
+              "RelativeToolTip": "DoohJecika.Interface\\DoohJecika.Interface.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-14T05:31:31.548Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

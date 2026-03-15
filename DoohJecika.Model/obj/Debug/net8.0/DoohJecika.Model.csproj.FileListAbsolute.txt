@@ -1,0 +1,12 @@
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Model\bin\Debug\net8.0\DoohJecika.Model.deps.json
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Model\bin\Debug\net8.0\DoohJecika.Model.dll
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Model\bin\Debug\net8.0\DoohJecika.Model.pdb
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Model\obj\Debug\net8.0\DoohJecika.Model.csproj.AssemblyReference.cache
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Model\obj\Debug\net8.0\DoohJecika.Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Model\obj\Debug\net8.0\DoohJecika.Model.AssemblyInfoInputs.cache
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Model\obj\Debug\net8.0\DoohJecika.Model.AssemblyInfo.cs
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Model\obj\Debug\net8.0\DoohJecika.Model.csproj.CoreCompileInputs.cache
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Model\obj\Debug\net8.0\DoohJecika.Model.dll
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Model\obj\Debug\net8.0\refint\DoohJecika.Model.dll
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Model\obj\Debug\net8.0\DoohJecika.Model.pdb
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Model\obj\Debug\net8.0\ref\DoohJecika.Model.dll

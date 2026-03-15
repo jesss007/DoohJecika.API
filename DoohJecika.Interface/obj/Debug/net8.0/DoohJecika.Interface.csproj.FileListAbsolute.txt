@@ -1,0 +1,15 @@
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\bin\Debug\net8.0\DoohJecika.Interface.deps.json
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\bin\Debug\net8.0\DoohJecika.Interface.dll
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\bin\Debug\net8.0\DoohJecika.Interface.pdb
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\bin\Debug\net8.0\DoohJecika.Model.dll
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\bin\Debug\net8.0\DoohJecika.Model.pdb
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\obj\Debug\net8.0\DoohJecika.Interface.csproj.AssemblyReference.cache
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\obj\Debug\net8.0\DoohJecika.Interface.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\obj\Debug\net8.0\DoohJecika.Interface.AssemblyInfoInputs.cache
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\obj\Debug\net8.0\DoohJecika.Interface.AssemblyInfo.cs
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\obj\Debug\net8.0\DoohJecika.Interface.csproj.CoreCompileInputs.cache
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\obj\Debug\net8.0\DoohJeci.A9DA7F43.Up2Date
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\obj\Debug\net8.0\DoohJecika.Interface.dll
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\obj\Debug\net8.0\refint\DoohJecika.Interface.dll
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\obj\Debug\net8.0\DoohJecika.Interface.pdb
+C:\Users\shree\source\repos\DoohJecika.API\DoohJecika.Interface\obj\Debug\net8.0\ref\DoohJecika.Interface.dll

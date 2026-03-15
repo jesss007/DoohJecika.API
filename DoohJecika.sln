@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoohJecika.API", "DoohJecika.API\DoohJecika.API.csproj", "{7F371421-71D2-4F47-9013-E9BBBDF4D983}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoohJecika.DataAccess", "DoohJecika.DataAccess\DoohJecika.DataAccess.csproj", "{3BAAA8A0-ABFC-485F-8B66-30FCCF9E5807}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoohJecika.Interface", "DoohJecika.Interface\DoohJecika.Interface.csproj", "{D4254D51-779A-4FCC-840D-95BA9CB87826}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoohJecika.Model", "DoohJecika.Model\DoohJecika.Model.csproj", "{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DoohJecika.Service", "DoohJecika.Service\DoohJecika.Service.csproj", "{DF6C7E93-0675-409F-93C2-16505E73CB62}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F371421-71D2-4F47-9013-E9BBBDF4D983}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F371421-71D2-4F47-9013-E9BBBDF4D983}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F371421-71D2-4F47-9013-E9BBBDF4D983}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F371421-71D2-4F47-9013-E9BBBDF4D983}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3BAAA8A0-ABFC-485F-8B66-30FCCF9E5807}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BAAA8A0-ABFC-485F-8B66-30FCCF9E5807}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BAAA8A0-ABFC-485F-8B66-30FCCF9E5807}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BAAA8A0-ABFC-485F-8B66-30FCCF9E5807}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D4254D51-779A-4FCC-840D-95BA9CB87826}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4254D51-779A-4FCC-840D-95BA9CB87826}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4254D51-779A-4FCC-840D-95BA9CB87826}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4254D51-779A-4FCC-840D-95BA9CB87826}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6BF83AA-E6A9-4C86-9F05-06F2AAC8BA3F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DF6C7E93-0675-409F-93C2-16505E73CB62}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DF6C7E93-0675-409F-93C2-16505E73CB62}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DF6C7E93-0675-409F-93C2-16505E73CB62}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DF6C7E93-0675-409F-93C2-16505E73CB62}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E67772B7-B241-4AD9-8F27-B9146145F2EE}
+	EndGlobalSection
+EndGlobal
